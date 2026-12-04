@@ -21,7 +21,7 @@ MonoBehaviour:
   fireRate: 2
   damage: 0
   projectileSpeed: 5
-  targetMode: 0
+  targetMode: 1
   effectType: 2
   slowMultiplier: 0.1
   slowDuration: 2
