@@ -40,9 +40,9 @@ MonoBehaviour:
   upgradeLevels:
   - levelName: Level 2
     upgradeCost: 70
-    damageBonus: 5
+    damageBonus: 10
     rangeBonus: 0.3
-    fireRateBonus: 1
+    fireRateBonus: 0.5
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
