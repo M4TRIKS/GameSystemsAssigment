@@ -15,7 +15,7 @@ MonoBehaviour:
   displayName: Damage Tower
   prefab: {fileID: 9215399825038353361, guid: acd9e56f72583bf46b60868e217283ef, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 70
+  cost: 85
   sellValue: 55
   range: 4.5
   fireRate: 2
@@ -39,7 +39,7 @@ MonoBehaviour:
   resourceInterval: 5
   upgradeLevels:
   - levelName: Level 2
-    upgradeCost: 70
+    upgradeCost: 85
     damageBonus: 10
     rangeBonus: 0.3
     fireRateBonus: 0.5
