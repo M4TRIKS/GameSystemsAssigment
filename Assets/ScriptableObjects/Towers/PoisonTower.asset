@@ -25,7 +25,7 @@ MonoBehaviour:
   effectType: 2
   slowMultiplier: 0.1
   slowDuration: 2
-  poisonDamagePerTick: 10
+  poisonDamagePerTick: 6
   poisonDuration: 3
   poisonTickRate: 1
   splashRadius: 1.5
