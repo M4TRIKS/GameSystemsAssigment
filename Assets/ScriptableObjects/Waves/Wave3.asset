@@ -15,7 +15,7 @@ MonoBehaviour:
   spawns:
   - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
     delayAfterSpawn: 1.2
-  - enemy: {fileID: 11400000, guid: 2dfd3f1766fec5540a17fc46baa4873d, type: 2}
+  - enemy: {fileID: 11400000, guid: 36ed6c965b7de0d42b9e1f4d1f6e073a, type: 2}
     delayAfterSpawn: 2
   - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
     delayAfterSpawn: 1.2
@@ -27,5 +27,5 @@ MonoBehaviour:
     delayAfterSpawn: 1.2
   - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
     delayAfterSpawn: 1.2
-  - enemy: {fileID: 11400000, guid: 2dfd3f1766fec5540a17fc46baa4873d, type: 2}
+  - enemy: {fileID: 11400000, guid: 36ed6c965b7de0d42b9e1f4d1f6e073a, type: 2}
     delayAfterSpawn: 2
