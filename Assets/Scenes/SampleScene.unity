@@ -1654,6 +1654,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WaveSpawner
   waves:
+  - {fileID: 11400000, guid: a7de47b14b149a04fbcfa50de55501af, type: 2}
   - {fileID: 11400000, guid: 42ed8e6a65bca5743adf212a41ae7eaf, type: 2}
   - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
   - {fileID: 11400000, guid: b4cbebd1e3bc2fa40a861773ee708dd7, type: 2}
