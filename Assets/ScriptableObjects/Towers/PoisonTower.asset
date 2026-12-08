@@ -18,16 +18,16 @@ MonoBehaviour:
   cost: 110
   sellValue: 80
   range: 3
-  fireRate: 2.5
-  damage: 0
+  fireRate: 0.3
+  damage: 5
   projectileSpeed: 5
   targetMode: 2
   effectType: 2
   slowMultiplier: 0.1
   slowDuration: 2
-  poisonDamagePerTick: 6
+  poisonDamagePerTick: 8
   poisonDuration: 3
-  poisonTickRate: 1
+  poisonTickRate: 0.7
   splashRadius: 1.5
   splashDamage: 10
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}
