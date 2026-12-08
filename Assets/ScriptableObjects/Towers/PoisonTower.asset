@@ -25,9 +25,9 @@ MonoBehaviour:
   effectType: 2
   slowMultiplier: 0.1
   slowDuration: 2
-  poisonDamagePerTick: 6
+  poisonDamagePerTick: 8
   poisonDuration: 3
-  poisonTickRate: 1
+  poisonTickRate: 0.7
   splashRadius: 1.5
   splashDamage: 10
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}
@@ -39,7 +39,7 @@ MonoBehaviour:
   resourceInterval: 5
   upgradeLevels:
   - levelName: Level 2
-    upgradeCost: 110
+    upgradeCost: 130
     damageBonus: 0
     rangeBonus: 0.3
     fireRateBonus: 0.3
