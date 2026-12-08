@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaveData
   spawns:
   - enemy: {fileID: 11400000, guid: 2dfd3f1766fec5540a17fc46baa4873d, type: 2}
-    delayAfterSpawn: 0.5
+    delayAfterSpawn: 1.5
